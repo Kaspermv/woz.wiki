@@ -1,0 +1,1 @@
+# Gruppelog for d. 29/09/2020
