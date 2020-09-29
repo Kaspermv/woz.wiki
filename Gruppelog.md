@@ -5,3 +5,8 @@ Gruppen blev enig om at arbejde med Verdensmål nr. 11: BÆREDYGTIGE BYER OG LOK
 Gruppen brainstormede problemer omkring Mål 11.
 
 Gruppen valgte delmål 1. slumkvartererne, til udarbejdelse af problemtræ.
+
+Vejleder kom igen, hvad skal vi bruge ham til: Processen i projektarbejdet. Opfølgning på e-tiviteter, Status på plan (lav tidsplan), plan over hvad der skal laves i dag, og hvad der skal laves til næste gang
+
+
+Gennem problemtræet blev vi enige om at vi har et fokusområde der hedder: Byfornyelse af slum
