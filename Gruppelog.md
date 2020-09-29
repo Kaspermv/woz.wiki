@@ -4,4 +4,4 @@ Gruppen blev enig om at arbejde med Verdensmål nr. 11: BÆREDYGTIGE BYER OG LOK
 
 Gruppen brainstormede problemer omkring Mål 11.
 
-Gruppen valgte slumkvarterne som delmål til udarbejdelse af problemtræ.
+Gruppen valgte delmål 1. slumkvartererne, til udarbejdelse af problemtræ.
