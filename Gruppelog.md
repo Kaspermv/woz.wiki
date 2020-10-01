@@ -15,3 +15,14 @@ Gruppen blev enige om, at møde op igen på torsdags efter forelæsningstimerne 
 
 ##  Gruppelog for d. 01/10/2020
 
+Gruppen besluttede sig for at hovedvariablen for projektet var livskvalitet i slum
+
+Gruppen opdaterede problemtræet og afgrænsede det i forhold til hovedvariablen
+
+Gruppen lavede udkast til problemformulering og underspørgsmål hertil
+
+Gruppen startede på at lave posteren til postersession
+
+Gruppen udviklede en tidsplan
+
+ 
