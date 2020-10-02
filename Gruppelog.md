@@ -11,7 +11,7 @@ Vejleder kom igen, hvad skal vi bruge ham til: Processen i projektarbejdet. Opf�
 
 Gennem problemtræet blev vi enige om at vi har et fokusområde der hedder: Byfornyelse af slum
 
-Gruppen blev enige om, at møde op igen på torsdags efter forelæsningstimerne for at arbejde videre på delpunkterne til posteret
+Gruppen blev enige, om at møde op igen på torsdags efter forelæsningstimerne for at arbejde videre på delpunkterne til posteret
 
 ##  Gruppelog for d. 01/10/2020
 
