@@ -28,7 +28,7 @@ Gruppen udviklede en tidsplan
  
 ## Gruppelog for d. 06/10/2020
 
-Gruppen fremlagde deres poster og fik feedback på fokusområder. Særligt skulle vi have fokus på at skrive tekst til  vores punkter7
+Gruppen fremlagde deres poster og fik feedback på fokusområder. Særligt skulle vi have fokus på at skrive tekst til  vores punkter
 
 Hertil uddelegerede vi skrive-opgaver til udførelse i projekttimen
 
@@ -44,4 +44,6 @@ Hans: Problemtræ og afgrænsning
 
 Jonas: Metodebestemmelse - Programudvikling
 
+
+Gruppen blev enige om at de uddelegerede punkter skulle laves færdige til torsdag d. 08/10/2020, så vi kunne mødes og færdiggøre posteren så den kan sendes om fredagen
 
