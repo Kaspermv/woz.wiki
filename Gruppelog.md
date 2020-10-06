@@ -26,3 +26,17 @@ Gruppen startede på at lave posteren til postersession
 Gruppen udviklede en tidsplan
 
  
+## Gruppelog for d. 06/10/2020
+
+Gruppen fremlagde deres poster og fik feedback på fokusområder. Særligt skulle vi have fokus på at skrive tekst til  vores punkter7
+
+Hertil uddelegerede vi skrive-opgaver til udførelse i projekttimen
+
+Okan: Introduktion
+Nicholas: Underspørgsmål til problemformulering
+Mathias: Fasemodel
+Kasper: Indledende problemanalyse
+Hans: Problemtræ og afgrænsning
+Jonas: Metodebestemmelse - Programudvikling
+
+
