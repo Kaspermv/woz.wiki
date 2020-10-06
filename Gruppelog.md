@@ -33,10 +33,15 @@ Gruppen fremlagde deres poster og fik feedback på fokusområder. Særligt skull
 Hertil uddelegerede vi skrive-opgaver til udførelse i projekttimen
 
 Okan: Introduktion
+
 Nicholas: Underspørgsmål til problemformulering
+
 Mathias: Fasemodel
+
 Kasper: Indledende problemanalyse
+
 Hans: Problemtræ og afgrænsning
+
 Jonas: Metodebestemmelse - Programudvikling
 
 
