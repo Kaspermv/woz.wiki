@@ -47,3 +47,10 @@ Jonas: Metodebestemmelse - Programudvikling
 
 Gruppen blev enige om at de uddelegerede punkter skulle laves færdige til torsdag d. 08/10/2020, så vi kunne mødes og færdiggøre posteren så den kan sendes om fredagen
 
+## Gruppelog for d. 08/10/2020
+
+Gruppen mødtes op efter forelæsningstimerne, undtagen Nicholas fordi han ikke havde det så godt
+
+Gruppen fik samlet op på uddelegerede punkter og fik skrevet lidt mere materiale til rapporten og posteret
+
+Gruppen fik hovedpunkterne fra projektgrundlaget opdateret på posteret og dermed blev posteret klar til aflevering
