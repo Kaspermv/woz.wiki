@@ -54,3 +54,10 @@ Gruppen mødtes op efter forelæsningstimerne, undtagen Nicholas fordi han ikke 
 Gruppen fik samlet op på uddelegerede punkter og fik skrevet lidt mere materiale til rapporten og posteret
 
 Gruppen fik hovedpunkterne fra projektgrundlaget opdateret på posteret og dermed blev posteret klar til aflevering
+
+
+## Gruppelog for d. 09/10/2020
+
+gruppen mødtes og færdiggjorde poster til aflevering 
+
+få rettelse blev lavet og posteren derefter afleveret.
