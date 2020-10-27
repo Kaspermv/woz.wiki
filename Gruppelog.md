@@ -61,3 +61,12 @@ Gruppen fik hovedpunkterne fra projektgrundlaget opdateret på posteret og derme
 gruppen mødtes og færdiggjorde poster til aflevering 
 
 få rettelse blev lavet og posteren derefter afleveret.
+
+
+## Gruppelog for d. 27/10/2020
+
+Efter et kort vejledermøde blev den foreløbige tidsplan nedskrevet.
+
+Herefter blev gamedesign færdiggjort og uarbejdelsen af CRC diagram påbegyndt.
+
+indledende implementering af nye features planlagt til den efterfølgende dag.
