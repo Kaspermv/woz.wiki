@@ -70,3 +70,14 @@ Efter et kort vejledermøde blev den foreløbige tidsplan nedskrevet.
 Herefter blev gamedesign færdiggjort og uarbejdelsen af CRC diagram påbegyndt.
 
 indledende implementering af nye features planlagt til den efterfølgende dag.
+
+## Gruppelog for d. 28-29/10/2020
+en række ønskede features blev udvalgt og fordelt blandt gruppens medlemmer hvorefter vi i par arbejde på disse de følgende dage.
+
+## Gruppelog for d. 3/11/2020
+Efter vejledermødet fremviste gruppemedlemmerne deres nyimplementerede kode og da der var enighed om reslutatet blev de enkelte branches merged til develop.
+
+Nye opgaver blev fordelt, herunder både kode- og rapportskrivning til de følgende dage.
+
+## Gruppelog for d. 6/11/2020
+Alt kode skrevet mellem tirsdag og torsdag blev 
