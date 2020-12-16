@@ -86,17 +86,23 @@ Alt kode skrevet mellem tirsdag og torsdag blev gennemgået og rettet til fælle
 Første iteration blev fremlagt for de andre grupper hvorefter vi sorterede i de suggestions vi modtog som feedback og derefter tilføjede de valgte til vores Kanban til fremtidig implementering.
 
 ## Gruppelog for d. 17/11/2020
-t
+Til vejledermødet drøftede vi hovedsageligt formelle krav til rapportens struktur og indhold hvorefter vi havde ønsket noget feedback på bla. vores nye krav og ganttkort hvilket vi efterfølgende fik rettet til. vi fordelte os i mindre grupper der undersøgte hvilke features i vores kanban vi ønskede at gå videre med.
 
-## Gruppelog for d. 20/11/2020
+## Gruppelog for d. 19/11/2020
+efter fortsat arbejde på rapporten fremlagde vi gruppevist de freatures vi havde udvalgt med fokus på hvordan de kunne implementeres i vores spil. 3 blev valgt ud og implementering af disse påbegyndt.
 
 ## Gruppelog for d. 24/11/2020
+Til dette møde talte vi først vores nye features over og fik merget de forskellige gruppers braches ind i develop og tjekket at alt kørte. Herefter drøftede vi igen implementeringen af JavaFX og gik i gang med den nye class "viewmanager" der skal håndtere det meste grafiske.
 
 ## Gruppelog for d. 26/11/2020
+spillet har nu grafik i form af baggrunde og en character. flere opgaver omkring JavaFX er delt ud til mindre grupper og dette arbejdes på frem til vejledermødet den 1/12.
 
 ## Gruppelog for d. 1/12/2020
+problemer vedrørende implementeringen af JavaFX diskuteres. Herunder problemer med vores characters hastighed på forskellige skærme med forskellige refresh rates. vejleder fik os her peget i den rigtige retning og en undergruppe fik til opgave at flytte hastighedens afhængighed fra skærmens refreshrate til delta-time (time modulet) så spillet selv regulerer hastigheden så den er ens på alle skærme.
+herimens arbejde de resterende gruppemedlemmer på rapporten.
 
 ## Gruppelog for d. 8/12/2020
+
 
 ## Gruppelog for d. 10/12/2020
 aftaler at mødes hver dag op til aflevering kl 14 fra og med den 13/12
