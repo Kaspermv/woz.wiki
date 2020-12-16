@@ -80,4 +80,34 @@ Efter vejledermødet fremviste gruppemedlemmerne deres nyimplementerede kode og 
 Nye opgaver blev fordelt, herunder både kode- og rapportskrivning til de følgende dage.
 
 ## Gruppelog for d. 6/11/2020
-Alt kode skrevet mellem tirsdag og torsdag blev 
+Alt kode skrevet mellem tirsdag og torsdag blev gennemgået og rettet til fælles i gruppen.
+
+## Gruppelog for d. 10/11/2020
+Første iteration blev fremlagt for de andre grupper hvorefter vi sorterede i de suggestions vi modtog som feedback og derefter tilføjede de valgte til vores Kanban til fremtidig implementering.
+
+## Gruppelog for d. 17/11/2020
+t
+
+## Gruppelog for d. 20/11/2020
+
+## Gruppelog for d. 24/11/2020
+
+## Gruppelog for d. 26/11/2020
+
+## Gruppelog for d. 1/12/2020
+
+## Gruppelog for d. 8/12/2020
+
+## Gruppelog for d. 10/12/2020
+aftaler at mødes hver dag op til aflevering kl 14 fra og med den 13/12
+## Gruppelog for d. 13/12/2020
+
+## Gruppelog for d. 14/12/2020
+
+## Gruppelog for d. 15/12/2020
+
+## Gruppelog for d. 16/12/2020
+
+## Gruppelog for d. 17/12/2020
+
+## Gruppelog for d. 18/12/2020
