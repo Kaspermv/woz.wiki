@@ -95,17 +95,22 @@ efter fortsat arbejde på rapporten fremlagde vi gruppevist de freatures vi havd
 Til dette møde talte vi først vores nye features over og fik merget de forskellige gruppers braches ind i develop og tjekket at alt kørte. Herefter drøftede vi igen implementeringen af JavaFX og gik i gang med den nye class "viewmanager" der skal håndtere det meste grafiske.
 
 ## Gruppelog for d. 26/11/2020
-spillet har nu grafik i form af baggrunde og en character. flere opgaver omkring JavaFX er delt ud til mindre grupper og dette arbejdes på frem til vejledermødet den 1/12.
+spillet har nu grafik i form af baggrunde og en character. flere opgaver omkring JavaFX er delt ud til mindre grupper og dette arbejdes på frem til vejledermødet den 1/12. tilmed er det besluttet at alt grafisk i spillet skal uarbejdes i pixelart hvortil alle i gruppen tildeles en række rum de skal have klar til den 1.
 
 ## Gruppelog for d. 1/12/2020
 problemer vedrørende implementeringen af JavaFX diskuteres. Herunder problemer med vores characters hastighed på forskellige skærme med forskellige refresh rates. vejleder fik os her peget i den rigtige retning og en undergruppe fik til opgave at flytte hastighedens afhængighed fra skærmens refreshrate til delta-time (time modulet) så spillet selv regulerer hastigheden så den er ens på alle skærme.
-herimens arbejde de resterende gruppemedlemmer på rapporten.
+herimens arbejde de resterende gruppemedlemmer på rapporten. fokus på krav og analyse
 
 ## Gruppelog for d. 8/12/2020
+vi gennemgår den nye implementering af delta-tid og spillet gennemgåes omhyggeligt i fællesskab hvor småting rettes til. gruppen deles i 2 hvor den ene halvdel fokuserer på at forbedre vores hitboxes mens den anden del konvereter inventory til hashmap. vi slutter dagen af med fælles at merge og tjekke alt igennem igen.
 
+## Gruppelog for d. 9/12/2020
+fælles slavisk gennemgang af koden hvor alle kommentare tjekkes og uddybes så alle har forståelse for spillets funktioner. der kommenteres yderligere og programmets ReadMe udarbejdes.
 
 ## Gruppelog for d. 10/12/2020
-aftaler at mødes hver dag op til aflevering kl 14 fra og med den 13/12
+gruppen samles og kigger igen på kodens læsbarhed og kommentering samt får tjekket at koden stemmer overens med gruppens forudbestemte syntaksregler.
+Da alle er tilfredse afleveres koden og det aftales at gruppen mødes virtuelt på discord hver dag kl 14:00 fra og med den 13/12 frem til afleveringen af rapporten den 18/12
+
 ## Gruppelog for d. 13/12/2020
 
 ## Gruppelog for d. 14/12/2020
