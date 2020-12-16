@@ -109,11 +109,14 @@ fælles slavisk gennemgang af koden hvor alle kommentare tjekkes og uddybes så 
 
 ## Gruppelog for d. 10/12/2020
 gruppen samles og kigger igen på kodens læsbarhed og kommentering samt får tjekket at koden stemmer overens med gruppens forudbestemte syntaksregler.
-Da alle er tilfredse afleveres koden og det aftales at gruppen mødes virtuelt på discord hver dag kl 14:00 fra og med den 13/12 frem til afleveringen af rapporten den 18/12
+Da alle er tilfredse afleveres koden og det aftales at gruppen mødes virtuelt på discord hver dag kl 14:00 fra og med den 13/12 frem til afleveringen af rapporten den 18/12. Tilmed skal alle have læst det af rapporten der er skrevet som forberedelse til søndagen.
 
 ## Gruppelog for d. 13/12/2020
+gruppen mødes kl 14:00 og gennemgår rapporten som den er foreløbig og der rettes til samt dannes et overblik over hvilke dele der mangler og/eller skal udvides. manglerne struktureres i vores Kanban og der tildeles cards til undergrupper på 2 personer som arbejder med disse frem til gruppemøde dagen efter.
 
 ## Gruppelog for d. 14/12/2020
+gruppen samles igen og gennemgår ændringer/tilføjelser og der tildeles nye cards som der arbejdes på.
+Alle gruppens medlemmer er så vidt muligt til stede på discord da dette giver mulighed for at stille spørgsmål på tværs og derved opnå bedre sammenhæng mellem de forskellige dele af rapporten.
 
 ## Gruppelog for d. 15/12/2020
 
