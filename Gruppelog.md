@@ -116,12 +116,10 @@ gruppen mødes kl 14:00 og gennemgår rapporten som den er foreløbig og der ret
 
 ## Gruppelog for d. 14/12/2020
 gruppen samles igen og gennemgår ændringer/tilføjelser og der tildeles nye cards som der arbejdes på.
-Alle gruppens medlemmer er så vidt muligt til stede på discord da dette giver mulighed for at stille spørgsmål på tværs og derved opnå bedre sammenhæng mellem de forskellige dele af rapporten.
-
-## Gruppelog for d. 15/12/2020
-
-## Gruppelog for d. 16/12/2020
+Alle gruppens medlemmer er så vidt muligt til stede på discord da dette giver mulighed for at stille spørgsmål på tværs og derved opnå bedre sammenhæng mellem de forskellige dele af rapporten. denne struktur fortsættes den 15. og 16/12.
 
 ## Gruppelog for d. 17/12/2020
+alle rapportens punkter nu afdækket og gruppen gennemlæser individuelt hele rapporten samt aniver forslag til rettelser både grammatisk og indholdsmæssigt. alle medlemsinformationer tjekkes og rapporten gennemåes samlet for formalia. Gruppens medlemmer skal som forberedelse til den 18. nu genlæse rapporten og igen angive forslag til rettelser.
 
 ## Gruppelog for d. 18/12/2020
+Alle forslag til rettelser gennemgåes fælles og dermed lægges sidste hånd på rapporten. rapporten eksporteres og bliver igen tjekket af gruppens medlemmer og herefter underskrevet og afleveret.
